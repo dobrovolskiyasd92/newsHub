@@ -1,0 +1,10 @@
+.addNewsForm {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+}
+
+.addNewsBtn {
+    display: inline-block;
+    margin-right: auto;
+}
